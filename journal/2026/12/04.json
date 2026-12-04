@@ -1,0 +1,62 @@
+{
+  "run": "2026-12-04T14:39:19.728Z",
+  "declencheur": "schedule",
+  "etapes": [
+    {
+      "nom": "BODACC (detection)",
+      "dureeS": 9
+    },
+    {
+      "nom": "Enrichissement NAF",
+      "dureeS": 100
+    },
+    {
+      "nom": "Qualification INPI (capital)",
+      "dureeS": 136
+    },
+    {
+      "nom": "Confirmation presse",
+      "dureeS": 6
+    },
+    {
+      "nom": "Levees presse (collecte)",
+      "dureeS": 3
+    },
+    {
+      "nom": "Lecture actes INPI (sens/montant)",
+      "dureeS": 216
+    },
+    {
+      "nom": "Digest email mode Dev",
+      "dureeS": 3
+    },
+    {
+      "nom": "Pipeline a11y (lot CrUX)",
+      "dureeS": 52
+    },
+    {
+      "nom": "Digest email mode a11y",
+      "dureeS": 0
+    }
+  ],
+  "echecs": [],
+  "purge": {
+    "bodacc_signaux": 117,
+    "a11y_prospects": 0,
+    "articles_presse": 0,
+    "levees_lues": 0
+  },
+  "tailles": {
+    "bodacc_signaux": 13452,
+    "a11y_prospects": 1397,
+    "articles_presse": 145,
+    "levees_lues": 24
+  },
+  "octetsBase": 4870144,
+  "lecture": {
+    "demandes": 15,
+    "lues": 15,
+    "levees": 32,
+    "rejets": 0
+  }
+}
