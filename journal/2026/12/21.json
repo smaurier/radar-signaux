@@ -1,0 +1,67 @@
+{
+  "run": "2026-12-21T14:38:12.386Z",
+  "declencheur": "schedule",
+  "etapes": [
+    {
+      "nom": "BODACC (detection)",
+      "dureeS": 11
+    },
+    {
+      "nom": "Enrichissement NAF",
+      "dureeS": 0
+    },
+    {
+      "nom": "Qualification INPI (capital)",
+      "dureeS": 0
+    },
+    {
+      "nom": "Confirmation presse",
+      "dureeS": 5
+    },
+    {
+      "nom": "Levees presse (collecte)",
+      "dureeS": 3
+    },
+    {
+      "nom": "Lecture actes INPI (sens/montant)",
+      "dureeS": 121
+    },
+    {
+      "nom": "Digest email mode Dev",
+      "dureeS": 0
+    },
+    {
+      "nom": "Pipeline a11y (lot CrUX)",
+      "dureeS": 52
+    },
+    {
+      "nom": "Digest email mode a11y",
+      "dureeS": 0
+    }
+  ],
+  "echecs": [
+    {
+      "etape": "Lecture des articles (Claude)",
+      "message": "aucun fichier de lectures alors que des articles étaient à lire : jeton absent ou expiré, quota de l'abonnement atteint, ou lecture en échec"
+    }
+  ],
+  "purge": {
+    "bodacc_signaux": 0,
+    "a11y_prospects": 0,
+    "articles_presse": 0,
+    "levees_lues": 0
+  },
+  "tailles": {
+    "bodacc_signaux": 14046,
+    "a11y_prospects": 1652,
+    "articles_presse": 259,
+    "levees_lues": 80
+  },
+  "octetsBase": 5124096,
+  "lecture": {
+    "demandes": 3,
+    "lues": 0,
+    "levees": 0,
+    "rejets": 0
+  }
+}
